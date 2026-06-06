@@ -1,0 +1,8 @@
+langchain
+langchain-core
+langchain-community
+langchain-ollama
+pymysql
+sqlalchemy
+pandas
+mysql-connector-python
